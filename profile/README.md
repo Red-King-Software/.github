@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Red-King-Software/gambit/main/docs/crown.svg" width="80" alt="Red King Software crown">
-</p>
-
-<h1 align="center">Red King Software</h1>
+<img src="banner.png" alt="Red King Software: the red crown and the Red King Software wordmark">
 
 <p align="center">
   <strong>A custom software studio from Spain.</strong><br>
