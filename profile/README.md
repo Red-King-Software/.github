@@ -9,20 +9,15 @@
 
 <a href="https://github.com/Red-King-Software/gambit"><img src="https://raw.githubusercontent.com/Red-King-Software/gambit/main/docs/screenshots/report-summary.png" alt="Gambit's report: a plain verdict, the page numbers and a bar that splits the processor time between apps and the rest of the page"></a>
 
-**[Gambit](https://github.com/Red-King-Software/gambit)** finds out which apps slow down a Shopify store.
-It loads the store with Lighthouse as a phone and as a desktop computer, works out who put every
-script and request on the page, and tells you in plain words which apps to look at first.
+**[Gambit](https://github.com/Red-King-Software/gambit)** finds out which apps slow down a Shopify store. It loads the store with Lighthouse as a phone and as a desktop computer, works out who put every script and request on the page, and tells you in plain words which apps to look at first.
 
 ```sh
 npx @red-king-software/gambit yourstore.com
 ```
 
-<a href="https://www.npmjs.com/package/@red-king-software/gambit"><img src="https://img.shields.io/npm/v/%40red-king-software%2Fgambit?color=c8102e&label=npm" alt="npm version"></a>
-<a href="https://github.com/Red-King-Software/gambit/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-4b5563" alt="MIT license"></a>
+<a href="https://www.npmjs.com/package/@red-king-software/gambit"><img src="https://img.shields.io/npm/v/%40red-king-software%2Fgambit?color=c8102e&label=npm" alt="npm version"></a> <a href="https://github.com/Red-King-Software/gambit/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-4b5563" alt="MIT license"></a>
 
-[Website](https://red-king-software.github.io/gambit/) ·
-[Guide: which app slows down your store](https://red-king-software.github.io/gambit/guides/find-slow-shopify-apps/) ·
-[How it works](https://red-king-software.github.io/gambit/how-it-works/)
+[Website](https://red-king-software.github.io/gambit/) · [Guide: which app slows down your store](https://red-king-software.github.io/gambit/guides/find-slow-shopify-apps/) · [How it works](https://red-king-software.github.io/gambit/how-it-works/)
 
 ## What we build
 
@@ -38,5 +33,4 @@ The three pieces of the crown are the three things we build: web, desktop and mo
 
 ---
 
-<sub>Red King Software is run by [Aaron Rojas](https://github.com/aaronrojas32). Shopify is a trademark of
-Shopify Inc.; Red King Software is not affiliated with Shopify.</sub>
+<sub>Red King Software is run by [Aaron Rojas](https://github.com/aaronrojas32). Shopify is a trademark of Shopify Inc.; Red King Software is not affiliated with Shopify.</sub>
